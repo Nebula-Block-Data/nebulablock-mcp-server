@@ -1,4 +1,5 @@
 # NebulaBlock API MCP
+[![Trust Score](https://archestra.ai/mcp-catalog/api/badge/quality/Nebula-Block-Data/nebulablock-mcp-server)](https://archestra.ai/mcp-catalog/nebula-block-data__nebulablock-mcp-server)
 
 This repository hosts the official NebulaBlock API Model Context Protocol (MCP) server. This server integrates with the `fastmcp` library to expose the full range of NebulaBlock API functionalities as accessible tools, enabling seamless and efficient interaction within any MCP-compatible environment.
 
