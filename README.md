@@ -34,6 +34,10 @@ This repository hosts the official NebulaBlock API Model Context Protocol (MCP) 
 *   `README.md`: This documentation file.
 *   `uv.lock`: Lock file for `uv` dependency management.
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/nebula-block-data-nebulablock-mcp-server).
+
 ## Installation and Setup
 
 To set up and run this project, follow these steps:
